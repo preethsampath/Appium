@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-04-19T18:40:08 IST" name="Default suite" finished-at="2025-04-19T18:40:23 IST" duration-ms="14856">
+    <groups>
+    </groups>
+    <test started-at="2025-04-19T18:40:08 IST" name="Default test" finished-at="2025-04-19T18:40:23 IST" duration-ms="14856">
+      <class name="workinglogic.DragandDropGesture">
+        <test-method signature="DragandDrop()[pri:0, instance:workinglogic.DragandDropGesture@4c1909a3]" started-at="2025-04-19T18:40:08 IST" name="DragandDrop" finished-at="2025-04-19T18:40:23 IST" duration-ms="14834" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DragandDrop -->
+      </class> <!-- workinglogic.DragandDropGesture -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
